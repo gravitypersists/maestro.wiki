@@ -4,8 +4,8 @@ It is intended to be fleshed out with the [Leaf framework](https://github.com/gr
 
 If you experience a page A, and this has two outcomes, you may define two results for these outcomes. Result A1 leads to page B, result A2 leads to C:
 
-`
+```
     A1 -> B
 A < 
     A2 -> C
-`
+```
